@@ -9,15 +9,20 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: 20 }
+        with:
+          node-version: 20
       - uses: actions/setup-java@v4
-        with: { distribution: temurin, java-version: 17 }
+        with:
+          distribution: temurin
+          java-version: 17
       - run: npm install
       - run: npx cap add android
       - name: Izinler (mikrofon, internet)
         run: |
           M=android/app/src/main/AndroidManifest.xml
           sed -i 's#<application#<uses-permission android:name="android.permission.INTERNET"/>\n    <uses-permission android:name="android.permission.RECORD_AUDIO"/>\n    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>\n    <application#' $M
+      - name: ImageMagick kur
+        run: sudo apt-get update && sudo apt-get install -y imagemagick
       - name: Uygulama simgesi
         run: |
           R=android/app/src/main/res
