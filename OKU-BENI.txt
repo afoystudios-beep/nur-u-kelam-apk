@@ -1,0 +1,13 @@
+NÛR-U KELÂM - APK YAPMA (Android Studio gerekmez)
+
+1) github.com'da ücretsiz hesap aç, yeni bir depo (repository) oluştur.
+2) Bu klasörün İÇİNDEKİ her şeyi (www, resources, package.json, capacitor.config.json,
+   .github klasörü dahil) depoya yükle. ".github" gizli klasör olabilir, yüklendiğinden emin ol.
+3) Depoda "Actions" sekmesi > "APK Derle" > "Run workflow".
+4) ~5-8 dakika sonra bittiğinde çalıştırmanın altındaki "Artifacts" bölümünden
+   "nur-u-kelam-apk" dosyasını indir, içinden app-debug.apk çıkar.
+5) Telefona kur (bilinmeyen kaynaklara izin ver).
+
+Not: Bu "debug" APK'dır, kendi telefonuna kurmak ve paylaşmak için uygundur.
+Play Store için imzalı (release) sürüm gerekir.
+Sesler: www/sesler/ klasöründe. Uygulama içinde gömülü olarak da var.

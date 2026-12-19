@@ -1,0 +1,7 @@
+{
+  "appId": "com.darulstore.nurukelam",
+  "appName": "Nûr-u Kelâm",
+  "webDir": "www",
+  "backgroundColor": "#041318",
+  "android": { "allowMixedContent": true }
+}
